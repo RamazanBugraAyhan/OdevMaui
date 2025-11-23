@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="OdevMaui.HomePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Ana Sayfa">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="Kişisel Bilgiler"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Image Source="profil.png"
+                   HeightRequest="180"
+                   WidthRequest="180"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Ramazan Buğra AYHAN"
+                   FontSize="20"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+            <Label Text="Bartın Üniversitesi"
+                   FontSize="16"
+                   HorizontalOptions="Center" />
+            <Label Text="Bilgisayar Mühendisliği 3. Sınıf"
+                   FontSize="16"
+                   HorizontalOptions="Center" />
+
+            <Frame Padding="15" BorderColor="White" BackgroundColor="DarkRed">
+                <Label Text="Bu uygulama: Kredi Hesaplama, Vücut Kitle İndeksi ve Renk Seçici ekranlarını içerir."
+                       HorizontalTextAlignment="Center" />
+            </Frame>
+
+            <Label Text="Menüden diğer sayfalara geçebilirsiniz."
+                   HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

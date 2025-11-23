@@ -1,0 +1,32 @@
+﻿# Build çıktıları
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+
+# Kullanıcıya özel ayarlar
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.csproj.user
+
+# Visual Studio cache
+.vs/
+*.VC.db
+
+# Paketler
+packages/
+*.nupkg
+*.snupkg
+
+# Log dosyaları
+*.log
+
+# Rider / VS Code / Diğer editör ayarları
+.idea/
+.vscode/
+
+# Mac/Windows çöp dosyaları
+.DS_Store
+Thumbs.db

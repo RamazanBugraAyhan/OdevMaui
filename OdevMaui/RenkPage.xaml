@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="OdevMaui.RenkPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Renk Seçici">
+
+	<Grid x:Name="rootGrid" Padding="20">
+
+        <VerticalStackLayout Spacing="10">
+
+            <Label Text="Kırmızı (R)" />
+			<HorizontalStackLayout>
+				<Slider x:Name="redSlider"
+                        Minimum="0" Maximum="255"
+                        ValueChanged="OnColorSliderChanged"
+                        WidthRequest="250" />
+				<Label x:Name="redLabel"
+                       VerticalOptions="Center" />
+			</HorizontalStackLayout>
+
+			<Label Text="Yeşil (G)" />
+			<HorizontalStackLayout>
+				<Slider x:Name="greenSlider"
+                        Minimum="0" Maximum="255"
+                        ValueChanged="OnColorSliderChanged"
+                        WidthRequest="250" />
+				<Label x:Name="greenLabel"
+                       VerticalOptions="Center" />
+			</HorizontalStackLayout>
+
+			<Label Text="Mavi (B)" />
+			<HorizontalStackLayout>
+				<Slider x:Name="blueSlider"
+                        Minimum="0" Maximum="255"
+                        ValueChanged="OnColorSliderChanged"
+                        WidthRequest="250" />
+				<Label x:Name="blueLabel"
+                       VerticalOptions="Center" />
+			</HorizontalStackLayout>
+
+            <Label Text="Renk Kodu:"
+                   FontAttributes="Bold" />
+            <Label x:Name="colorCodeLabel"
+                   FontSize="18"
+                   FontAttributes="Bold" />
+
+			<HorizontalStackLayout Spacing="10">
+				<Button Text="Kopyala" Clicked="OnCopyClicked" />
+				<Button Text="Rastgele Renk" Clicked="OnRandomClicked" />
+			</HorizontalStackLayout>
+
+		</VerticalStackLayout>
+
+	</Grid>
+</ContentPage>

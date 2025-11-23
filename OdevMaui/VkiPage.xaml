@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="OdevMaui.VkiPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="VKİ Hesaplama">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="25">
+            <Label Text="Boy (cm)" FontSize="18" />
+
+            <HorizontalStackLayout Spacing="20" VerticalOptions="Start">
+
+                <HorizontalStackLayout Spacing="10">
+                    <Slider x:Name="heightSlider"
+                            Minimum="100"
+                            Maximum="250"
+                            Value="170"
+                            ValueChanged="HeightSlider_ValueChanged"
+                            WidthRequest="250"/>
+
+                    <Entry x:Name="heightEntry"
+                           Text="170"
+                           Keyboard="Numeric"
+                           WidthRequest="80"
+                           TextChanged="HeightEntry_TextChanged"/>
+                </HorizontalStackLayout>
+
+                <VerticalStackLayout VerticalOptions="Start">
+                    <Label x:Name="heightLabel"
+                           FontSize="16"
+                           TextColor="Gray"/>
+                </VerticalStackLayout>
+
+            </HorizontalStackLayout>
+
+
+            <Label Text="Kilo (kg)" FontSize="18" />
+
+            <HorizontalStackLayout Spacing="20" VerticalOptions="Start">
+
+                <HorizontalStackLayout Spacing="10">
+                    <Slider x:Name="weightSlider"
+                            Minimum="30"
+                            Maximum="200"
+                            Value="70"
+                            ValueChanged="WeightSlider_ValueChanged"
+                            WidthRequest="250"/>
+
+                    <Entry x:Name="weightEntry"
+                           Text="70"
+                           Keyboard="Numeric"
+                           WidthRequest="80"
+                           TextChanged="WeightEntry_TextChanged"/>
+                </HorizontalStackLayout>
+
+                <VerticalStackLayout VerticalOptions="Start">
+                    <Label x:Name="weightLabel"
+                           FontSize="16"
+                           TextColor="Gray"/>
+                </VerticalStackLayout>
+
+            </HorizontalStackLayout>
+
+
+
+            <Label x:Name="bmiValueLabel"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+            <Label x:Name="bmiStatusLabel"
+                   FontSize="18"
+                   TextColor="Gray"
+                   HorizontalOptions="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
